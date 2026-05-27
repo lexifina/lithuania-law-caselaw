@@ -1,0 +1,11 @@
+{
+  "path": "lithuania/national/caselaw",
+  "name": "Lithuania: case law",
+  "language": "lt",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "lt/national/caselaw",
+  "coverage": "3,427 decisions of the Konstitucinis Teismas, Lietuvos Aukščiausiasis Teismas and Lietuvos vyriausiasis administracinis teismas, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
